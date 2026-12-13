@@ -1,4 +1,16 @@
 {
+  "redirects": [
+    {
+      "source": "/l/ccla{/}?",
+      "destination": "https://lp.acm.org.br/ccla/",
+      "statusCode": 301
+    },
+    {
+      "source": "/l/centro-de-eventos-acm{/}?",
+      "destination": "https://eventos.acm.org.br/",
+      "statusCode": 301
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
